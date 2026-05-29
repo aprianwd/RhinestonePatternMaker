@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  background: #050712;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+/* Jangan styling semua svg global, karena icon lucide ikut membesar */
+.preview-svg svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
